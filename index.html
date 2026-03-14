@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EnergyX - Instant Energy Drink</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(8px);
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#ff7a00;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+position:relative;
+}
+
+nav ul li a::after{
+content:"";
+position:absolute;
+width:0%;
+height:2px;
+background:#ff7a00;
+left:0;
+bottom:-5px;
+transition:.3s;
+}
+
+nav ul li a:hover::after{
+width:100%;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 8%;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:65px;
+line-height:1.1;
+}
+
+.hero-text span{
+color:#ff7a00;
+text-shadow:0 0 15px #ff7a00;
+}
+
+.hero-text p{
+margin:20px 0;
+color:#aaa;
+}
+
+.btn{
+padding:13px 32px;
+border:none;
+background:#ff7a00;
+color:white;
+border-radius:6px;
+cursor:pointer;
+margin-right:10px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 0 20px #ff7a00;
+}
+
+/* ENERGY DRINK IMAGE */
+
+.energy-img{
+width:340px;
+filter:drop-shadow(0 0 30px #ff7a00);
+animation:float 4s ease-in-out infinite;
+transition:transform .4s;
+border-radius: 5%;
+}
+
+.energy-img:hover{
+transform:rotate(-6deg) scale(1.05);
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-20px)}
+100%{transform:translateY(0)}
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 8%;
+}
+
+.title{
+text-align:center;
+color:#ff7a00;
+margin-bottom:40px;
+}
+
+/* DRINK CARDS */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1a1a1a;
+padding:30px;
+border-radius:10px;
+text-align:center;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #ff7a00;
+}
+
+/* BENEFITS */
+
+.benefits{
+background:#111;
+}
+
+.benefit-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+}
+
+.benefit{
+background:#1a1a1a;
+padding:25px;
+border-radius:10px;
+text-align:center;
+transition:.3s;
+}
+
+.benefit:hover{
+background:#ff7a00;
+transform:scale(1.05);
+}
+
+/* LIQUID WAVE */
+
+.wave{
+position:relative;
+height:120px;
+background:#0b0b0b;
+}
+
+.wave svg{
+position:absolute;
+top:-1px;
+}
+
+/* REVIEWS */
+
+.review{
+max-width:650px;
+margin:auto;
+background:#1a1a1a;
+padding:40px;
+border-radius:10px;
+text-align:center;
+}
+
+/* CTA */
+
+.cta{
+text-align:center;
+background:linear-gradient(120deg,#ff7a00,#ff3c00);
+padding:80px 20px;
+}
+
+footer{
+background:#111;
+text-align:center;
+padding:25px;
+color:#777;
+}
+
+/* SCROLL ANIMATION */
+
+.hidden{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.show{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">EnergyX</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#drinks">Drinks</a></li>
+<li><a href="#benefits">Benefits</a></li>
+<li><a href="#reviews">Reviews</a></li>
+</ul>
+
+</nav>
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+
+<h1>Unleash Your <span>Energy</span></h1>
+
+<p>
+Premium instant energy drink designed for gamers, athletes and creators.
+</p>
+
+<button class="btn">Shop Now</button>
+<button class="btn">Explore</button>
+
+</div>
+
+<img class="energy-img" src="https://img.freepik.com/premium-photo/black-energy-drink-can-with-electric-yellow-golden-energy-lightning-background_892235-26348.jpg?semt=ais_rp_50_assets&w=740&q=80" alt="Energy Drink">
+
+</section>
+
+<div class="wave">
+
+<svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height:100%; width:100%;">
+<path d="M0.00,49.98 C150.00,150.00 349.20,-50.00 500.00,49.98 L500.00,150.00 L0.00,150.00 Z" style="stroke:none; fill:#111;"></path>
+</svg>
+
+</div>
+
+<section id="drinks">
+
+<h2 class="title">Energy Flavors</h2>
+
+<div class="grid">
+
+<div class="card hidden">
+<h3>Classic Boost</h3>
+<p>Fast powerful instant energy.</p>
+</div>
+
+<div class="card hidden">
+<h3>Citrus Charge</h3>
+<p>Refreshing citrus explosion.</p>
+</div>
+
+<div class="card hidden">
+<h3>Berry Power</h3>
+<p>Sweet berry energy fuel.</p>
+</div>
+
+<div class="card hidden">
+<h3>Zero Sugar</h3>
+<p>Clean energy without crash.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="benefits hidden" id="benefits">
+
+<h2 class="title">Benefits</h2>
+
+<div class="benefit-grid">
+
+<div class="benefit">⚡ Instant Energy</div>
+<div class="benefit">🎮 Gaming Focus</div>
+<div class="benefit">💪 Workout Boost</div>
+<div class="benefit">🌿 Natural Formula</div>
+
+</div>
+
+</section>
+
+<section id="reviews">
+
+<h2 class="title">Reviews</h2>
+
+<div class="review">
+
+<p id="reviewText">
+"Best energy boost for my gaming sessions!"
+</p>
+
+<h4 id="reviewAuthor">- Alex</h4>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Boost Your Energy Today</h2>
+
+<button class="btn">Order Now</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 EnergyX</p>
+
+</footer>
+
+<script>
+
+/* SCROLL ANIMATION */
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show")
+}
+})
+})
+
+document.querySelectorAll(".hidden").forEach(el=>{
+observer.observe(el)
+})
+
+/* REVIEW SLIDER */
+
+const reviews=[
+{text:"Best energy boost for my gaming sessions!",author:"Alex"},
+{text:"Perfect before my gym workouts.",author:"Riya"},
+{text:"Amazing taste and instant energy.",author:"Arjun"}
+]
+
+let index=0
+
+setInterval(()=>{
+
+index=(index+1)%reviews.length
+
+reviewText.textContent=reviews[index].text
+reviewAuthor.textContent="- "+reviews[index].author
+
+},4000)
+
+</script>
+
+</body>
+
+</html>
